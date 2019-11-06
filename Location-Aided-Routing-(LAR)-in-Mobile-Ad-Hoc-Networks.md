@@ -1,0 +1,1 @@
+[Location-Aided Routing (LAR) in Mobile Ad Hoc Networks Yottttg-BaeKo and Nitin H. Vaidya](http://www.cs.jhu.edu/~cs647/class-papers/Routing%20algorithms/p66-ko.pdf)
