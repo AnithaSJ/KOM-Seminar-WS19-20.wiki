@@ -1,0 +1,1 @@
+[Wireless sensor networks: a survey I.F. Akyildiz, W. Su*, Y. Sankarasubramaniam, E. Cayirci](http://www.ee.oulu.fi/~carlos/WSNPapers/AK02.pdf)
